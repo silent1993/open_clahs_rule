@@ -7,8 +7,8 @@ DOMAIN-SUFFIX,strava.com
 DOMAIN-SUFFIX,maap.cc
 DOMAIN-SUFFIX,rapha.cc
 DOMAIN-SUFFIX,pasnormalstudios.com
+DOMAIN-SUFFIX,rei.com
 DOMAIN-SUFFIX,xmrth.com
-DOMAIN-SUFFIX,gying.si
 DOMAIN-SUFFIX,xmrth.one
 DOMAIN-SUFFIX,docker.io
 DOMAIN-SUFFIX,ghcr.io
@@ -16,10 +16,15 @@ DOMAIN-SUFFIX,npmjs.org
 DOMAIN-SUFFIX,nekobt.to
 DOMAIN-SUFFIX,to
 DOMAIN-SUFFIX,vfsglobal.com
+
+# Apple Private Relay / iCloud 专用代理
+DOMAIN-SUFFIX,mask.icloud.com
+DOMAIN-SUFFIX,mask-h2.icloud.com
+DOMAIN-SUFFIX,mask-api.icloud.com
+
 # 域名关键字匹配
 DOMAIN-KEYWORD,1e100
 DOMAIN-KEYWORD,xmrth
-DOMAIN-KEYWORD,gying
 DOMAIN-KEYWORD,arcteryx
 DOMAIN-KEYWORD,ollama
 DOMAIN-KEYWORD,torrent
@@ -36,11 +41,9 @@ DOMAIN-SUFFIX,1dot1dot1dot1.cloudflare-dns.com
 DOMAIN-SUFFIX,dot.sb
 DOMAIN-SUFFIX,dns.umbrella.com
 DOMAIN-SUFFIX,dns.quad9.net
-DOMAIN-SUFFIX,dns.google
 DOMAIN-SUFFIX,cloudflare-dns.com
 DOMAIN-SUFFIX,doh.dns.sb
 DOMAIN-SUFFIX,doh.opendns.com
-DOMAIN-SUFFIX,dns.quad9.net
 DOMAIN-SUFFIX,hk-hkg.doh.sb
 IP-CIDR,8.8.8.8/32,no-resolve
 IP-CIDR,8.8.4.4/32,no-resolve
